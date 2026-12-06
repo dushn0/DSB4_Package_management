@@ -1,0 +1,13 @@
+         338782 function calls (331796 primitive calls) in 1.759 seconds
+
+   Ordered by: cumulative time
+   List reduced from 466 to 5 due to restriction <5>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    1.759    1.759 <frozen runpy>:262(run_path)
+        1    0.000    0.000    1.758    1.758 <frozen runpy>:91(_run_module_code)
+        1    0.000    0.000    1.758    1.758 <frozen runpy>:65(_run_code)
+        1    0.000    0.000    1.758    1.758 {built-in method builtins.exec}
+        1    0.000    0.000    1.758    1.758 src\ex04\financial_enhanced.py:1(<module>)
+
+

@@ -1,0 +1,660 @@
+         335242 function calls (328286 primitive calls) in 1.315 seconds
+
+   Ordered by: internal time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      149    0.739    0.005    0.739    0.005 {method 'read' of '_ssl._SSLSocket' objects}
+        1    0.237    0.237    0.237    0.237 {method 'do_handshake' of '_ssl._SSLSocket' objects}
+        1    0.171    0.171    0.171    0.171 {method 'load_verify_locations' of '_ssl._SSLContext' objects}
+     2063    0.015    0.000    0.088    0.000 html\parser.py:407(parse_starttag)
+    20877    0.010    0.000    0.010    0.000 {method 'match' of 're.Pattern' objects}
+        2    0.009    0.005    0.135    0.068 html\parser.py:203(goahead)
+11962/5015    0.008    0.000    0.020    0.000 {method 'sub' of 're.Pattern' objects}
+     6947    0.006    0.000    0.016    0.000 html\parser.py:92(_replace_attr_charref)
+     2063    0.005    0.000    0.031    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\__init__.py:995(handle_starttag)
+     2063    0.005    0.000    0.008    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\builder\__init__.py:382(_replace_cdata_list_attribute_values)
+    22937    0.005    0.000    0.005    0.000 {method 'group' of 're.Match' objects}
+     4421    0.004    0.000    0.018    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\__init__.py:834(endData)
+     1818    0.004    0.000    0.025    0.000 html\parser.py:465(parse_endtag)
+     2064    0.004    0.000    0.014    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\element.py:1884(__init__)
+     2063    0.004    0.000    0.037    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\builder\_htmlparser.py:148(handle_starttag)
+     6698    0.003    0.000    0.003    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\element.py:386(setup)
+       91    0.003    0.000    0.003    0.000 {method 'decompress' of 'zlib.Decompress' objects}
+     2063    0.003    0.000    0.019    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\builder\_htmlparser.py:210(handle_endtag)
+     2317    0.003    0.000    0.006    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\__init__.py:875(object_was_parsed)
+     2063    0.003    0.000    0.005    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\__init__.py:958(_popToTag)
+     8077    0.003    0.000    0.004    0.000 _markupbase.py:44(updatepos)
+     2317    0.002    0.000    0.004    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\element.py:1549(__new__)
+     6947    0.002    0.000    0.003    0.000 html\__init__.py:91(_replace_charref)
+     2064    0.002    0.000    0.003    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\__init__.py:817(pushTag)
+     2317    0.002    0.000    0.003    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\__init__.py:740(string_container)
+    14266    0.002    0.000    0.002    0.000 {method 'append' of 'list' objects}
+     4198    0.002    0.000    0.002    0.000 {method 'search' of 're.Pattern' objects}
+18714/18708    0.002    0.000    0.002    0.000 {built-in method builtins.isinstance}
+    11525    0.002    0.000    0.002    0.000 {method 'lower' of 'str' objects}
+    11350    0.002    0.000    0.002    0.000 {method 'get' of 'dict' objects}
+     2352    0.002    0.000    0.013    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:1703(match)
+     2063    0.002    0.000    0.002    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\__init__.py:794(popTag)
+     6947    0.002    0.000    0.008    0.000 html\__init__.py:122(unescape)
+    11252    0.002    0.000    0.002    0.000 {method 'end' of 're.Match' objects}
+     2352    0.002    0.000    0.008    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:1581(_match_selectors)
+    13168    0.002    0.000    0.002    0.000 {method 'startswith' of 'str' objects}
+     5137    0.001    0.000    0.001    0.000 typing.py:426(inner)
+     2063    0.001    0.000    0.016    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\__init__.py:1061(handle_endtag)
+     2365    0.001    0.000    0.003    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:243(get_descendants)
+     6222    0.001    0.000    0.001    0.000 {method 'count' of 'str' objects}
+     5006    0.001    0.000    0.022    0.000 html\parser.py:104(_unescape_attrvalue)
+     2063    0.001    0.000    0.004    0.000 html\parser.py:455(check_for_whole_start_tag)
+     1328    0.001    0.000    0.001    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\__init__.py:914(_linkage_fixer)
+     1688    0.001    0.000    0.001    0.000 {method 'findall' of 're.Pattern' objects}
+        1    0.001    0.001    0.001    0.001 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\models.py:1049(text)
+     9015    0.001    0.000    0.001    0.000 {method 'endswith' of 'str' objects}
+     2352    0.001    0.000    0.002    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:829(match_tagname)
+     2335    0.001    0.000    0.001    0.000 {built-in method __new__ of type object at 0x00007FFFA21898A0}
+     2352    0.001    0.000    0.001    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:628(get_tag)
+     2190    0.001    0.000    0.002    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\builder\_htmlparser.py:228(handle_data)
+        1    0.001    0.001    1.314    1.314 src\ex04\financial.py:1(<module>)
+     4870    0.001    0.000    0.001    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\element.py:3264(descendants)
+     2352    0.001    0.000    0.004    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:838(match_tag)
+       68    0.001    0.000    0.017    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:1670(select)
+     2063    0.001    0.000    0.001    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\element.py:2078(is_empty_element)
+     2352    0.001    0.000    0.010    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:1549(match_selectors)
+     4184    0.001    0.000    0.001    0.000 {method 'start' of 're.Match' objects}
+     2337    0.001    0.000    0.001    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\__init__.py:1073(handle_data)
+      694    0.001    0.000    0.002    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:395(get_classes)
+      149    0.001    0.000    0.740    0.005 ssl.py:1289(recv_into)
+     7232    0.001    0.000    0.001    0.000 typing.py:2371(cast)
+4737/4736    0.001    0.000    0.001    0.000 {built-in method builtins.len}
+       11    0.001    0.000    0.204    0.019 {method 'join' of 'bytes' objects}
+      694    0.001    0.000    0.001    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:366(get_attribute_by_name)
+        1    0.001    0.001    0.001    0.001 {built-in method _socket.getaddrinfo}
+     2357    0.001    0.000    0.009    0.000 {built-in method builtins.next}
+     2365    0.000    0.000    0.003    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:234(get_tag_descendants)
+     2064    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\builder\__init__.py:290(can_be_empty_element)
+     2546    0.000    0.000    0.001    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:97(is_doc)
+        1    0.000    0.000    0.000    0.000 {method 'connect' of '_socket.socket' objects}
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.compile}
+     2352    0.000    0.000    0.001    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_types.py:359(__iter__)
+      149    0.000    0.000    0.739    0.005 ssl.py:1129(read)
+     2368    0.000    0.000    0.001    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:102(is_tag)
+       92    0.000    0.000    0.004    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\response.py:153(decompress)
+      149    0.000    0.000    0.741    0.005 socket.py:706(readinto)
+     2384    0.000    0.000    0.000    0.000 {method 'join' of 'str' objects}
+      694    0.000    0.000    0.001    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:787(match_namespace)
+     2064    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\builder\__init__.py:636(set_up_substitutions)
+     2030    0.000    0.000    0.000    0.000 {method 'keys' of 'dict' objects}
+      694    0.000    0.000    0.002    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:1001(match_classes)
+     2097    0.000    0.000    0.000    0.000 {method 'strip' of 'str' objects}
+     1844    0.000    0.000    0.000    0.000 {method 'find' of 'str' objects}
+     2063    0.000    0.000    0.000    0.000 _markupbase.py:36(getpos)
+     2129    0.000    0.000    0.000    0.000 {method 'pop' of 'list' objects}
+       31    0.000    0.000    0.190    0.006 {method 'read' of '_io.BufferedReader' objects}
+     1818    0.000    0.000    0.000    0.000 html\parser.py:182(clear_cdata_mode)
+     2378    0.000    0.000    0.000    0.000 {built-in method builtins.iter}
+       37    0.000    0.000    0.551    0.015 {method 'readline' of '_io.BufferedReader' objects}
+        3    0.000    0.000    0.000    0.000 {built-in method _io.open_code}
+     2352    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:289(get_tag_name)
+       92    0.000    0.000    0.203    0.002 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\response.py:1407(read_chunked)
+      149    0.000    0.000    0.000    0.000 {method '_checkReadable' of '_io._IOBase' objects}
+        1    0.000    0.000    1.313    1.313 src\ex04\financial.py:8(financial)
+      694    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:608(get_tag_ns)
+      694    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_types.py:404(get)
+      146    0.000    0.000    0.002    0.000 html\parser.py:368(parse_comment)
+      146    0.000    0.000    0.001    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\builder\_htmlparser.py:324(handle_comment)
+        1    0.000    0.000    0.000    0.000 ssl.py:1361(_real_close)
+       91    0.000    0.000    0.004    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\response.py:642(_decode)
+        5    0.000    0.000    0.000    0.000 {method 'readlines' of '_io._IOBase' objects}
+      149    0.000    0.000    0.000    0.000 {method '_checkClosed' of '_io._IOBase' objects}
+       60    0.000    0.000    0.000    0.000 enum.py:1596(__or__)
+      737    0.000    0.000    0.000    0.000 {method 'items' of 'dict' objects}
+       13    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:551(__init__)
+        1    0.000    0.000    0.001    0.001 email\parser.py:56(parsestr)
+      707    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\element.py:477(_is_xml)
+        1    0.000    0.000    0.000    0.000 {function socket.close at 0x0000023E6A974EA0}
+        7    0.000    0.000    0.000    0.000 {method 'write' of '_io.StringIO' objects}
+       52    0.000    0.000    0.000    0.000 html\parser.py:172(set_cdata_mode)
+      694    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:603(supports_namespaces)
+        3    0.000    0.000    0.000    0.000 {built-in method nt._path_exists}
+      150    0.000    0.000    0.000    0.000 socket.py:744(readable)
+       19    0.000    0.000    0.190    0.010 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\response.py:1385(_handle_chunk)
+       63    0.000    0.000    0.001    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\builder\_htmlparser.py:128(handle_startendtag)
+      180    0.000    0.000    0.000    0.000 enum.py:1589(_get_value)
+      151    0.000    0.000    0.000    0.000 {method '__exit__' of 'memoryview' objects}
+        2    0.000    0.000    0.000    0.000 {built-in method winreg.OpenKey}
+        1    0.000    0.000    0.135    0.135 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\__init__.py:211(__init__)
+        3    0.000    0.000    0.000    0.000 {built-in method winreg.QueryValueEx}
+       52    0.000    0.000    0.000    0.000 re\__init__.py:330(_compile)
+        1    0.000    0.000    0.000    0.000 email\feedparser.py:472(_parse_headers)
+       28    0.000    0.000    0.190    0.007 http\client.py:635(_safe_read)
+      181    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:279(get_parent)
+        2    0.000    0.000    0.000    0.000 urllib\request.py:2495(getproxies_environment)
+        2    0.000    0.000    0.000    0.000 {built-in method nt.stat}
+       70    0.000    0.000    0.000    0.000 enum.py:695(__call__)
+       20    0.000    0.000    0.009    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\response.py:1362(_update_chunk_length)
+        2    0.000    0.000    0.000    0.000 {method '__exit__' of '_io._IOBase' objects}
+       92    0.000    0.000    0.203    0.002 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\models.py:933(generate)
+        6    0.000    0.000    0.000    0.000 email\feedparser.py:218(_parsegen)
+       92    0.000    0.000    0.203    0.002 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\response.py:1262(stream)
+        1    0.000    0.000    0.084    0.084 http\client.py:213(_read_headers)
+        1    0.000    0.000    0.410    0.410 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connection.py:792(connect)
+       24    0.000    0.000    0.000    0.000 email\_policybase.py:301(header_source_parse)
+      300    0.000    0.000    0.000    0.000 ssl.py:1117(_checkClosed)
+        8    0.000    0.000    0.000    0.000 <frozen _collections_abc>:979(update)
+        8    0.000    0.000    0.000    0.000 email\message.py:500(get)
+      185    0.000    0.000    0.000    0.000 {method 'rindex' of 'str' objects}
+       13    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\__init__.py:46(compile)
+       92    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\response.py:203(has_unconsumed_tail)
+       68    0.000    0.000    0.017    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:1777(iselect)
+        2    0.000    0.000    0.000    0.000 socket.py:221(__init__)
+        1    0.000    0.000    0.237    0.237 ssl.py:990(_create)
+        1    0.000    0.000    0.000    0.000 <frozen zipimport>:343(_read_directory)
+       10    0.000    0.000    0.000    0.000 urllib\parse.py:374(urlparse)
+       12    0.000    0.000    0.000    0.000 queue.py:177(get)
+       70    0.000    0.000    0.000    0.000 enum.py:1156(__new__)
+        6    0.000    0.000    0.000    0.000 {method 'read' of '_io.StringIO' objects}
+       28    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\_collections.py:257(__getitem__)
+       11    0.000    0.000    0.000    0.000 queue.py:137(put)
+    59/57    0.000    0.000    0.000    0.000 {method 'encode' of 'str' objects}
+       13    0.000    0.000    0.000    0.000 <frozen _collections_abc>:835(__eq__)
+        1    0.000    0.000    1.158    1.158 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\sessions.py:752(send)
+        5    0.000    0.000    0.000    0.000 email\feedparser.py:102(push)
+       41    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\structures.py:59(__setitem__)
+        1    0.000    0.000    0.544    0.544 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connection.py:607(getresponse)
+       24    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\element.py:2139(_all_strings)
+       13    0.000    0.000    0.017    0.001 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:1772(select)
+        1    0.000    0.000    0.543    0.543 http\client.py:324(begin)
+      172    0.000    0.000    0.000    0.000 <frozen os>:735(__iter__)
+       52    0.000    0.000    0.000    0.000 enum.py:199(__get__)
+       46    0.000    0.000    0.000    0.000 <frozen _collections_abc>:897(__iter__)
+       92    0.000    0.000    0.000    0.000 {built-in method builtins.max}
+        1    0.000    0.000    0.458    0.458 http\client.py:291(_read_status)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\ssl_.py:184(create_urllib3_context)
+        1    0.000    0.000    0.408    0.408 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connection.py:1006(_ssl_wrap_socket_and_match_hostname)
+        1    0.000    0.000    0.000    0.000 {method 'write' of '_ssl._SSLSocket' objects}
+       93    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\element.py:2438(get)
+        2    0.000    0.000    0.000    0.000 http\client.py:430(close)
+       52    0.000    0.000    0.000    0.000 re\__init__.py:287(compile)
+       24    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\_collections.py:306(add)
+       13    0.000    0.000    0.017    0.001 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\css.py:162(select)
+       13    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_types.py:383(__init__)
+       31    0.000    0.000    0.000    0.000 email\feedparser.py:79(readline)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connection.py:442(close)
+       24    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connection.py:85(_normalize_header_value)
+       13    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\css.py:92(_rs)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connection.py:491(request)
+       30    0.000    0.000    0.000    0.000 email\_policybase.py:289(_sanitize_header)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\__init__.py:674(reset)
+       40    0.000    0.000    0.000    0.000 {built-in method _abc._abc_instancecheck}
+       35    0.000    0.000    0.000    0.000 {method 'split' of 'str' objects}
+       31    0.000    0.000    0.000    0.000 email\feedparser.py:129(__next__)
+        1    0.000    0.000    0.000    0.000 {method '_wrap_socket' of '_ssl._SSLContext' objects}
+        4    0.000    0.000    0.000    0.000 email\message.py:535(get_all)
+       13    0.000    0.000    0.017    0.001 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\element.py:3310(select)
+       25    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\element.py:671(_last_descendant)
+        1    0.000    0.000    0.001    0.001 email\parser.py:41(parse)
+        1    0.000    0.000    0.000    0.000 ssl.py:504(set_alpn_protocols)
+       13    0.000    0.000    0.017    0.001 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\__init__.py:181(select)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\url.py:471(parse_url)
+       12    0.000    0.000    0.000    0.000 <frozen os>:712(__getitem__)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\builder\__init__.py:108(lookup)
+       30    0.000    0.000    0.000    0.000 <frozen _collections_abc>:827(items)
+        1    0.000    0.000    0.954    0.954 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connectionpool.py:598(urlopen)
+       36    0.000    0.000    0.000    0.000 {built-in method builtins.any}
+        1    0.000    0.000    1.159    1.159 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\sessions.py:557(request)
+       40    0.000    0.000    0.000    0.000 <frozen abc>:117(__instancecheck__)
+        1    0.000    0.000    0.001    0.001 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\connection.py:27(create_connection)
+       31    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\element.py:2451(get_attribute_list)
+       13    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_types.py:440(__init__)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\adapters.py:365(build_response)
+        1    0.000    0.000    0.954    0.954 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\adapters.py:634(send)
+        1    0.000    0.000    0.953    0.953 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connectionpool.py:383(_make_request)
+       50    0.000    0.000    0.000    0.000 {built-in method builtins.hasattr}
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\poolmanager.py:97(_default_key_normalizer)
+        3    0.000    0.000    0.000    0.000 encodings\idna.py:179(encode)
+        1    0.000    0.000    1.159    1.159 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\api.py:74(get)
+        3    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\url.py:361(_normalize_host)
+        1    0.000    0.000    0.001    0.001 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connection.py:233(_new_conn)
+        5    0.000    0.000    0.000    0.000 http\client.py:1294(putheader)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\sessions.py:511(prepare_request)
+        5    0.000    0.000    0.000    0.000 {method 'settimeout' of '_socket.socket' objects}
+       30    0.000    0.000    0.000    0.000 email\_policybase.py:319(header_fetch_parse)
+        1    0.000    0.000    0.000    0.000 http\client.py:1138(putrequest)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\_collections.py:341(extend)
+       31    0.000    0.000    0.000    0.000 email\utils.py:47(_has_surrogates)
+        1    0.000    0.000    0.001    0.001 http\client.py:231(_parse_header_lines)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\_collections.py:141(clear)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connectionpool.py:1203(_close_pool_connections)
+        7    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\sessions.py:76(merge_setting)
+      168    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\element.py:2497(__bool__)
+       55    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_types.py:364(__len__)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\retry.py:415(_is_method_retryable)
+       13    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_types.py:446(_validate)
+       10    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\builder\_htmlparser.py:305(handle_entityref)
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        1    0.000    0.000    1.315    1.315 <frozen runpy>:262(run_path)
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.print}
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connectionpool.py:181(__init__)
+        1    0.000    0.000    0.408    0.408 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\ssl_.py:367(ssl_wrap_socket)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\response.py:745(__init__)
+        4    0.000    0.000    0.000    0.000 email\message.py:602(get_content_type)
+        1    0.000    0.000    1.159    1.159 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\api.py:24(request)
+        1    0.000    0.000    0.135    0.135 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\builder\_htmlparser.py:488(feed)
+       11    0.000    0.000    0.000    0.000 <frozen _collections_abc>:808(get)
+        9    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\url.py:432(_idna_encode)
+       13    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\element.py:3379(__init__)
+       24    0.000    0.000    0.000    0.000 email\message.py:517(set_raw)
+        7    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\utils.py:376(to_key_val_list)
+       14    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1390(_handle_fromlist)
+       52    0.000    0.000    0.000    0.000 enum.py:1337(value)
+       23    0.000    0.000    0.000    0.000 threading.py:306(__exit__)
+        1    0.000    0.000    0.000    0.000 socket.py:304(makefile)
+        1    0.000    0.000    1.314    1.314 <frozen runpy>:91(_run_module_code)
+        1    0.000    0.000    0.000    0.000 pkgutil.py:212(get_importer)
+        6    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\structures.py:49(__init__)
+       12    0.000    0.000    0.000    0.000 urllib\parse.py:119(_coerce_args)
+       30    0.000    0.000    0.000    0.000 {method 'rstrip' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 email\feedparser.py:139(__init__)
+       15    0.000    0.000    0.000    0.000 {built-in method builtins.all}
+       12    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\element.py:534(get_text)
+       25    0.000    0.000    0.000    0.000 {method 'lstrip' of 'str' objects}
+        8    0.000    0.000    0.000    0.000 typing.py:2104(__instancecheck__)
+       22    0.000    0.000    0.000    0.000 threading.py:398(notify)
+       13    0.000    0.000    0.000    0.000 {method 'split' of 'bytes' objects}
+       41    0.000    0.000    0.000    0.000 {built-in method builtins.getattr}
+        1    0.000    0.000    0.001    0.001 <frozen runpy>:250(_get_code_from_file)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connection.py:91(_normalize_header_values)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\cookies.py:135(extract_cookies_to_jar)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\response.py:482(__init__)
+        1    0.000    0.000    0.000    0.000 ssl.py:1252(sendall)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\models.py:763(__init__)
+       27    0.000    0.000    0.000    0.000 {method 'setdefault' of 'dict' objects}
+       23    0.000    0.000    0.000    0.000 threading.py:303(__enter__)
+        1    0.000    0.000    0.237    0.237 ssl.py:1365(do_handshake)
+        4    0.000    0.000    0.000    0.000 http\cookiejar.py:1262(__init__)
+       18    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\structures.py:64(__getitem__)
+        1    0.000    0.000    0.000    0.000 http\cookiejar.py:1357(add_cookie_header)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\models.py:481(prepare_url)
+        6    0.000    0.000    0.000    0.000 {method 'fullmatch' of 're.Pattern' objects}
+       13    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\element.py:3335(css)
+        9    0.000    0.000    0.000    0.000 urllib\parse.py:205(_hostinfo)
+        3    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\cookies.py:579(cookiejar_from_dict)
+        6    0.000    0.000    0.000    0.000 email\feedparser.py:178(_call_parse)
+        6    0.000    0.000    0.000    0.000 {method 'decode' of 'bytes' objects}
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\builder\_htmlparser.py:386(__init__)
+        1    0.000    0.000    0.000    0.000 http\client.py:442(flush)
+        1    0.000    0.000    0.000    0.000 email\message.py:489(items)
+        8    0.000    0.000    0.000    0.000 urllib\parse.py:164(hostname)
+        6    0.000    0.000    0.000    0.000 socket.py:100(_intenum_converter)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connectionpool.py:1076(_new_conn)
+        1    0.000    0.000    0.000    0.000 {built-in method nt._path_isdir}
+        1    0.000    0.000    0.000    0.000 socket.py:782(close)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\sessions.py:442(__init__)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\utils.py:231(get_netrc_auth)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\models.py:563(prepare_headers)
+        3    0.000    0.000    0.000    0.000 <frozen ntpath>:343(expanduser)
+        1    0.000    0.000    0.237    0.237 ssl.py:449(wrap_socket)
+        1    0.000    0.000    0.000    0.000 html\parser.py:343(parse_html_declaration)
+       12    0.000    0.000    0.000    0.000 <frozen os>:786(encodekey)
+       23    0.000    0.000    0.000    0.000 queue.py:305(_qsize)
+       22    0.000    0.000    0.000    0.000 threading.py:318(_is_owned)
+       13    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:138(is_xml_tree)
+       51    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\element.py:2601(__eq__)
+        3    0.000    0.000    0.204    0.068 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\models.py:1030(content)
+        5    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\structures.py:70(__iter__)
+       55    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:808(match_attributes)
+        1    0.000    0.000    0.001    0.001 socket.py:960(getaddrinfo)
+        1    0.000    0.000    0.000    0.000 socket.py:497(_real_close)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\response.py:207(flush)
+       26    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_types.py:409(__iter__)
+        2    0.000    0.000    0.000    0.000 ssl.py:669(verify_mode)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\builder\_htmlparser.py:85(__init__)
+        1    0.000    0.000    0.543    0.543 http\client.py:1386(getresponse)
+        5    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connection.py:477(putheader)
+        5    0.000    0.000    0.001    0.000 email\feedparser.py:173(feed)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\utils.py:810(should_bypass_proxies)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\sessions.py:883(close)
+       13    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:345(has_html_ns)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\sessions.py:831(merge_environment_settings)
+        2    0.000    0.000    0.000    0.000 http\cookiejar.py:1681(extract_cookies)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\adapters.py:201(__init__)
+        1    0.000    0.000    0.000    0.000 {built-in method today}
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connection.py:689(__init__)
+       22    0.000    0.000    0.000    0.000 {method 'acquire' of '_thread.lock' objects}
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\builder\__init__.py:204(__init__)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\builder\_htmlparser.py:333(handle_decl)
+        3    0.000    0.000    0.000    0.000 {function HTTPResponse.close at 0x0000023E6AA70860}
+        1    0.000    0.000    0.000    0.000 http\client.py:867(__init__)
+        1    0.000    0.000    0.000    0.000 email\message.py:243(get_payload)
+        1    0.000    0.000    0.000    0.000 http\client.py:1015(close)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\adapters.py:555(close)
+       13    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:89(assert_valid_input)
+        1    0.000    0.000    0.000    0.000 weakref.py:585(__call__)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\poolmanager.py:201(__init__)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\models.py:422(prepare)
+       25    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\structures.py:71(<genexpr>)
+        6    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\cookies.py:348(__iter__)
+        1    0.000    0.000    0.000    0.000 collections\__init__.py:599(__init__)
+       10    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\util.py:19(to_str)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\response.py:679(_flush_decoder)
+        3    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\cookies.py:45(__init__)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\utils.py:137(proxy_bypass)
+       23    0.000    0.000    0.000    0.000 {method '__enter__' of '_thread.lock' objects}
+        3    0.000    0.000    0.000    0.000 typing.py:1665(__subclasscheck__)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\utils.py:885(select_proxy)
+        1    0.000    0.000    0.085    0.085 http\client.py:245(parse_headers)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\utils.py:99(proxy_bypass_registry)
+        2    0.000    0.000    0.000    0.000 http\cookiejar.py:1600(make_cookies)
+        1    0.000    0.000    0.135    0.135 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\__init__.py:658(_feed)
+       25    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\_collections.py:295(__iter__)
+       30    0.000    0.000    0.000    0.000 {method 'partition' of 'str' objects}
+        6    0.000    0.000    0.000    0.000 <frozen _collections_abc>:815(__contains__)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\response.py:40(assert_header_parsing)
+        4    0.000    0.000    0.000    0.000 email\message.py:29(_splitparam)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\response.py:916(_error_catcher)
+       13    0.000    0.000    0.000    0.000 {built-in method builtins.sorted}
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\url.py:277(_encode_invalid_chars)
+        1    0.000    0.000    0.000    0.000 email\feedparser.py:54(__init__)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\retry.py:222(__init__)
+        3    0.000    0.000    0.000    0.000 {method 'seek' of '_io.BufferedReader' objects}
+        1    0.000    0.000    0.000    0.000 queue.py:46(__init__)
+        2    0.000    0.000    0.000    0.000 encodings\cp1251.py:18(encode)
+        5    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connection.py:204(host)
+       13    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\css.py:81(_ns)
+        1    0.000    0.000    0.000    0.000 socket.py:694(__init__)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\_collections.py:240(__init__)
+        1    0.000    0.000    0.000    0.000 inspect.py:1823(getattr_static)
+        4    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\timeout.py:109(__init__)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\adapters.py:455(get_connection_with_tls_context)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\poolmanager.py:245(_new_pool)
+        1    0.000    0.000    0.000    0.000 <frozen zipimport>:68(__init__)
+        3    0.000    0.000    0.000    0.000 typing.py:1374(__instancecheck__)
+        5    0.000    0.000    0.000    0.000 email\feedparser.py:123(pushlines)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\response.py:148(__init__)
+        6    0.000    0.000    0.000    0.000 http\cookiejar.py:1228(deepvalues)
+        1    0.000    0.000    0.000    0.000 {method 'flush' of 'zlib.Decompress' objects}
+        1    0.000    0.000    0.000    0.000 http\client.py:261(__init__)
+        1    0.000    0.000    0.410    0.410 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connectionpool.py:1117(_validate_conn)
+       25    0.000    0.000    0.000    0.000 {method 'popleft' of 'collections.deque' objects}
+        1    0.000    0.000    0.000    0.000 ssl.py:541(minimum_version)
+        1    0.000    0.000    0.000    0.000 weakref.py:568(__init__)
+        2    0.000    0.000    0.000    0.000 contextlib.py:145(__exit__)
+        1    0.000    0.000    0.000    0.000 {method 'getsockopt' of '_socket.socket' objects}
+        3    0.000    0.000    0.000    0.000 {built-in method builtins.issubclass}
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\url.py:323(_remove_path_dot_segments)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\_collections.py:82(__init__)
+        4    0.000    0.000    0.000    0.000 inspect.py:1810(_shadowed_dict)
+        6    0.000    0.000    0.000    0.000 threading.py:122(RLock)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\utils.py:547(_parse_content_type_header)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connectionpool.py:1012(__init__)
+       10    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\dammit.py:106(HTML_ENTITY_TO_CHARACTER)
+        3    0.000    0.000    0.000    0.000 {built-in method _abc._abc_subclasscheck}
+        3    0.000    0.000    0.000    0.000 threading.py:281(__init__)
+       11    0.000    0.000    0.000    0.000 queue.py:308(_put)
+        1    0.000    0.000    0.000    0.000 html\parser.py:143(reset)
+       12    0.000    0.000    0.000    0.000 <frozen os>:780(check_str)
+       39    0.000    0.000    0.000    0.000 collections\__init__.py:613(__missing__)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\poolmanager.py:346(connection_from_pool_key)
+        8    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\utils.py:1098(_validate_header_part)
+       31    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\builder\__init__.py:680(<genexpr>)
+        1    0.000    0.000    1.314    1.314 {built-in method builtins.exec}
+        1    0.000    0.000    0.000    0.000 email\feedparser.py:184(close)
+       12    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\timeout.py:130(_validate_timeout)
+        1    0.000    0.000    0.000    0.000 email\feedparser.py:71(close)
+        1    0.000    0.000    0.000    0.000 socket.py:507(detach)
+        5    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connection.py:526(<genexpr>)
+        1    0.000    0.000    0.000    0.000 urllib\request.py:2692(getproxies_registry)
+       19    0.000    0.000    0.000    0.000 {method 'upper' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\response.py:1321(closed)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connection.py:457(putrequest)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\models.py:112(path_url)
+        1    0.000    0.000    0.000    0.000 html\parser.py:133(__init__)
+        3    0.000    0.000    0.000    0.000 {method 'update' of 'dict' objects}
+        1    0.000    0.000    0.000    0.000 email\feedparser.py:197(_new_message)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\poolmanager.py:321(connection_from_context)
+        1    0.000    0.000    0.000    0.000 {method 'close' of '_io.BufferedReader' objects}
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\request.py:233(body_to_chunks)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\connection.py:93(_set_socket_options)
+        4    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\utils.py:1087(check_header_validity)
+        1    0.000    0.000    0.000    0.000 {method 'getpeername' of '_socket.socket' objects}
+        1    0.000    0.000    0.000    0.000 {method 'setsockopt' of '_socket.socket' objects}
+        1    0.000    0.000    0.000    0.000 http\client.py:1029(send)
+        2    0.000    0.000    0.000    0.000 contextlib.py:303(helper)
+       11    0.000    0.000    0.000    0.000 queue.py:311(_get)
+        1    0.000    0.000    0.000    0.000 <frozen runpy>:33(__enter__)
+        1    0.000    0.000    1.314    1.314 <frozen runpy>:65(_run_code)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\adapters.py:307(cert_verify)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\response.py:810(release_conn)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\utils.py:569(get_encoding_from_headers)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\cookies.py:153(get_cookie_header)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\adapters.py:239(init_poolmanager)
+       23    0.000    0.000    0.000    0.000 {method '__exit__' of '_thread.lock' objects}
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\models.py:1140(raise_for_status)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:209(get_children)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\sessions.py:888(mount)
+        3    0.000    0.000    0.000    0.000 <frozen abc>:121(__subclasscheck__)
+       30    0.000    0.000    0.000    0.000 <frozen _collections_abc>:850(__init__)
+        1    0.000    0.000    0.000    0.000 urllib\parse.py:951(quote_from_bytes)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\cookies.py:604(merge_cookies)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connection.py:167(__init__)
+        2    0.000    0.000    0.000    0.000 contextlib.py:136(__enter__)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\adapters.py:565(request_url)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\_collections.py:100(__setitem__)
+        1    0.000    0.000    0.000    0.000 socket.py:517(family)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\response.py:618(_init_decoder)
+        9    0.000    0.000    0.000    0.000 {method 'values' of 'collections.OrderedDict' objects}
+        1    0.000    0.000    0.000    0.000 http\client.py:1084(_send_output)
+        3    0.000    0.000    0.000    0.000 email\message.py:626(get_content_maintype)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\poolmanager.py:283(clear)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\models.py:321(__init__)
+       13    0.000    0.000    0.000    0.000 {method 'rpartition' of 'str' objects}
+        2    0.000    0.000    0.000    0.000 contextlib.py:108(__init__)
+        3    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\timeout.py:126(resolve_default_timeout)
+       13    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\css.py:59(__init__)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\adapters.py:85(_urllib3_request_context)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\retry.py:423(is_retry)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connectionpool.py:82(__init__)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\response.py:860(_init_length)
+        1    0.000    0.000    0.000    0.000 http\client.py:425(_close_conn)
+        1    0.000    0.000    0.000    0.000 {method '_set_alpn_protocols' of '_ssl._SSLContext' objects}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:145(_path_stat)
+        2    0.000    0.000    0.000    0.000 <frozen os>:856(fsdecode)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connectionpool.py:300(_put_conn)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\poolmanager.py:292(connection_from_host)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\models.py:151(_encode_params)
+        1    0.000    0.000    0.000    0.000 urllib\request.py:2741(getproxies)
+        5    0.000    0.000    0.000    0.000 {method 'extend' of 'collections.deque' objects}
+       11    0.000    0.000    0.000    0.000 {method 'pop' of 'dict' objects}
+        9    0.000    0.000    0.000    0.000 {method 'values' of 'dict' objects}
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\models.py:574(prepare_body)
+        1    0.000    0.000    0.000    0.000 inspect.py:1784(_check_class)
+        1    0.000    0.000    0.000    0.000 pkgutil.py:26(read_code)
+        1    0.000    0.000    0.000    0.000 ssl.py:441(_encode_hostname)
+        1    0.000    0.000    0.237    0.237 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\ssl_.py:465(_ssl_wrap_socket_impl)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\utils.py:1070(get_auth_from_url)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\utils.py:951(default_headers)
+        1    0.000    0.000    0.000    0.000 <frozen runpy>:28(__init__)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\models.py:668(prepare_auth)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\_collections.py:93(__getitem__)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\sessions.py:186(resolve_redirects)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\models.py:697(prepare_cookies)
+        1    0.000    0.000    0.135    0.135 html\parser.py:153(feed)
+        4    0.000    0.000    0.000    0.000 {built-in method time.time}
+        5    0.000    0.000    0.000    0.000 {method 'truncate' of '_io.StringIO' objects}
+        5    0.000    0.000    0.000    0.000 {method 'copy' of 'dict' objects}
+        1    0.000    0.000    0.000    0.000 inspect.py:1775(_check_instance)
+        1    0.000    0.000    0.000    0.000 http\client.py:949(_wrap_ipv6)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connectionpool.py:116(_new_pool_queue)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\sessions.py:508(__exit__)
+        2    0.000    0.000    0.000    0.000 {method 'clear' of 'collections.OrderedDict' objects}
+        1    0.000    0.000    0.000    0.000 urllib\parse.py:525(urlunparse)
+        1    0.000    0.000    0.000    0.000 socket.py:491(_decref_socketios)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\ssl_.py:441(is_ipaddress)
+        8    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\retry.py:273(<genexpr>)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\response.py:372(_get_decoder)
+        6    0.000    0.000    0.000    0.000 http\cookiejar.py:1754(__iter__)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\models.py:258(register_hook)
+        1    0.000    0.000    0.000    0.000 <frozen runpy>:60(__exit__)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\utils.py:680(unquote_unreserved)
+        2    0.000    0.000    0.000    0.000 {built-in method _codecs.charmap_encode}
+        4    0.000    0.000    0.000    0.000 {method 'acquire' of '_thread.RLock' objects}
+       10    0.000    0.000    0.000    0.000 {method 'seek' of '_io.StringIO' objects}
+        1    0.000    0.000    0.000    0.000 urllib\parse.py:536(urlunsplit)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\ssl_.py:145(resolve_cert_reqs)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\timeout.py:188(clone)
+        1    0.000    0.000    0.000    0.000 <frozen ntpath>:573(abspath)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\url.py:453(_encode_target)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\timeout.py:172(from_float)
+        1    0.000    0.000    0.000    0.000 {method 'flush' of '_io.BufferedReader' objects}
+        2    0.000    0.000    0.000    0.000 logging\__init__.py:1498(debug)
+        1    0.000    0.000    0.000    0.000 socket.py:501(close)
+        1    0.000    0.000    0.000    0.000 http\cookiejar.py:1735(clear_expired_cookies)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\response.py:404(__init__)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\utils.py:873(get_environ_proxies)
+        1    0.000    0.000    0.000    0.000 http\client.py:396(_check_close)
+        1    0.000    0.000    0.000    0.000 urllib\parse.py:692(unquote)
+       10    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connection.py:479(<genexpr>)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connection.py:435(proxy_is_tunneling)
+        9    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\_types.py:42(is_prepared)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\element.py:210(__new__)
+        1    0.000    0.000    0.000    0.000 {method 'Close' of 'winreg.PyHKEY' objects}
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1717(path_hook_for_FileFinder)
+        1    0.000    0.000    0.000    0.000 <frozen runpy>:42(__exit__)
+        1    0.000    0.000    0.000    0.000 ssl.py:1225(send)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\timeout.py:202(start_connect)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\sessions.py:870(get_adapter)
+        3    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\hooks.py:25(default_hooks)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\models.py:405(__init__)
+       13    0.000    0.000    0.000    0.000 {built-in method builtins.hash}
+        1    0.000    0.000    0.000    0.000 {built-in method zlib.decompressobj}
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connectionpool.py:262(_get_conn)
+        6    0.000    0.000    0.000    0.000 http\client.py:1066(_output)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\url.py:110(__new__)
+        5    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\_internal_utils.py:26(to_native_string)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\__init__.py:313(deprecated_argument)
+        1    0.000    0.000    0.000    0.000 urllib\parse.py:978(urlencode)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\models.py:912(iter_content)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\poolmanager.py:390(_merge_pool_kwargs)
+        1    0.000    0.000    0.000    0.000 email\parser.py:17(__init__)
+        1    0.000    0.000    0.000    0.000 ssl.py:569(hostname_checks_common_name)
+        1    0.000    0.000    0.000    0.000 http\cookiejar.py:1298(_cookie_attrs)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connectionpool.py:352(_get_timeout)
+        1    0.000    0.000    0.000    0.000 _markupbase.py:27(__init__)
+       13    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_types.py:424(__hash__)
+        4    0.000    0.000    0.000    0.000 {method '__exit__' of '_thread.RLock' objects}
+        1    0.000    0.000    0.000    0.000 {method 'append' of 'bytearray' objects}
+        2    0.000    0.000    0.000    0.000 {built-in method sys.audit}
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\timeout.py:245(read_timeout)
+        2    0.000    0.000    0.000    0.000 email\message.py:150(__init__)
+        1    0.000    0.000    0.000    0.000 ssl.py:555(options)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\utils.py:819(get_proxy)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\utils.py:704(requote_uri)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\adapters.py:125(__init__)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\models.py:874(is_redirect)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\element.py:2501(__setitem__)
+       13    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_types.py:449(<genexpr>)
+       11    0.000    0.000    0.000    0.000 {method 'isascii' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 urllib\parse.py:193(_userinfo)
+        2    0.000    0.000    0.000    0.000 http\client.py:453(isclosed)
+       12    0.000    0.000    0.000    0.000 urllib\parse.py:108(_noop)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connection.py:428(proxy_is_forwarding)
+        1    0.000    0.000    0.000    0.000 http\cookiejar.py:1291(_cookies_for_request)
+        1    0.000    0.000    0.000    0.000 {built-in method nt._getfullpathname}
+        2    0.000    0.000    0.000    0.000 {method 'tell' of '_io.BufferedReader' objects}
+        1    0.000    0.000    0.000    0.000 <frozen _collections_abc>:853(__len__)
+        1    0.000    0.000    0.000    0.000 urllib\parse.py:875(quote)
+        2    0.000    0.000    0.000    0.000 ssl.py:677(verify_mode)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\response.py:572(retries)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\sessions.py:134(get_redirect_target)
+        2    0.000    0.000    0.000    0.000 {method 'rfind' of 'bytes' objects}
+        2    0.000    0.000    0.000    0.000 {method 'extend' of 'list' objects}
+        1    0.000    0.000    0.000    0.000 email\message.py:337(set_payload)
+        1    0.000    0.000    0.000    0.000 ssl.py:430(__new__)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connectionpool.py:1178(_normalize_host)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\sessions.py:108(merge_hooks)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\cookies.py:391(update)
+        3    0.000    0.000    0.000    0.000 {method 'gettimeout' of '_socket.socket' objects}
+        4    0.000    0.000    0.000    0.000 {method 'release' of '_thread.RLock' objects}
+        2    0.000    0.000    0.000    0.000 {method 'pop' of 'collections.OrderedDict' objects}
+        1    0.000    0.000    0.000    0.000 email\feedparser.py:210(_pop_message)
+        1    0.000    0.000    0.000    0.000 http\client.py:1322(endheaders)
+        1    0.000    0.000    0.000    0.000 ssl.py:559(options)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\builder\_htmlparser.py:416(prepare_markup)
+        1    0.000    0.000    0.000    0.000 ssl.py:661(verify_flags)
+        4    0.000    0.000    0.000    0.000 http\cookiejar.py:885(__init__)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\hooks.py:32(dispatch_hook)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\structures.py:89(copy)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\builder\__init__.py:274(initialize_soup)
+        2    0.000    0.000    0.000    0.000 logging\__init__.py:1765(isEnabledFor)
+        1    0.000    0.000    0.000    0.000 urllib\parse.py:156(username)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\response.py:1353(supports_chunked_reads)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\models.py:465(prepare_method)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\models.py:720(prepare_hooks)
+        3    0.000    0.000    0.000    0.000 {method 'groups' of 're.Match' objects}
+        4    0.000    0.000    0.000    0.000 {method 'items' of 'collections.OrderedDict' objects}
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\connection.py:103(allowed_gai_family)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\response.py:91(is_response_to_head)
+        1    0.000    0.000    0.000    0.000 {method 'rstrip' of 'bytes' objects}
+        1    0.000    0.000    0.000    0.000 <frozen runpy>:50(__init__)
+        1    0.000    0.000    0.000    0.000 ssl.py:665(verify_flags)
+        1    0.000    0.000    0.000    0.000 urllib\parse.py:175(port)
+        1    0.000    0.000    0.000    0.000 <string>:1(<lambda>)
+        2    0.000    0.000    0.000    0.000 email\message.py:211(is_multipart)
+        3    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\_request_methods.py:51(__init__)
+        4    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\cookies.py:128(info)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\adapters.py:403(build_connection_pool_key_attributes)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\soupsieve\css_match.py:176(get_tag_children)
+        1    0.000    0.000    0.000    0.000 {method 'extend' of 'bytearray' objects}
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:169(_path_isdir)
+        1    0.000    0.000    0.000    0.000 <frozen runpy>:54(__enter__)
+        1    0.000    0.000    0.000    0.000 http\client.py:1265(_encode_request)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\_internal_utils.py:39(unicode_is_ascii)
+        3    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\utils.py:243(<genexpr>)
+        5    0.000    0.000    0.000    0.000 {built-in method nt.fspath}
+        1    0.000    0.000    0.000    0.000 collections\__init__.py:673(update)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:155(_path_is_mode_type)
+        3    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\timeout.py:227(connect_timeout)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\request.py:176(set_file_position)
+        1    0.000    0.000    0.000    0.000 http\client.py:1286(_validate_host)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\builder\__init__.py:765(_initialize_xml_detector)
+        1    0.000    0.000    0.000    0.000 _markupbase.py:32(reset)
+        1    0.000    0.000    0.000    0.000 socket.py:523(type)
+        1    0.000    0.000    0.000    0.000 http\client.py:1269(_validate_method)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\utils.py:787(set_environ)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\builder\__init__.py:791(_root_tag_encountered)
+        1    0.000    0.000    0.000    0.000 {built-in method _socket.getdefaulttimeout}
+        1    0.000    0.000    0.000    0.000 {built-in method nt._path_normpath}
+        2    0.000    0.000    0.000    0.000 {built-in method time.perf_counter}
+        1    0.000    0.000    0.000    0.000 {function HTTPResponse.flush at 0x0000023E6AA70900}
+        1    0.000    0.000    0.000    0.000 {method 'reverse' of 'list' objects}
+        2    0.000    0.000    0.000    0.000 {method 'update' of 'collections.OrderedDict' objects}
+        1    0.000    0.000    0.000    0.000 http\client.py:926(_get_hostport)
+        1    0.000    0.000    0.000    0.000 http\client.py:1278(_validate_path)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\response.py:510(<genexpr>)
+        3    0.000    0.000    0.000    0.000 http\cookiejar.py:44(_debug)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\structures.py:73(__len__)
+        1    0.000    0.000    0.000    0.000 html\parser.py:162(close)
+        1    0.000    0.000    0.000    0.000 {method 'fileno' of '_socket.socket' objects}
+        1    0.000    0.000    0.000    0.000 {method 'sort' of 'list' objects}
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:645(parent)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\ssl_.py:168(resolve_ssl_version)
+        1    0.000    0.000    0.000    0.000 ssl.py:1121(_check_connected)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\utils.py:942(default_user_agent)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connection.py:223(host)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\models.py:652(prepare_content_length)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\bs4\builder\__init__.py:282(reset)
+        1    0.000    0.000    0.000    0.000 {method 'cast' of 'memoryview' objects}
+        2    0.000    0.000    0.000    0.000 email\feedparser.py:126(__iter__)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connection.py:414(is_closed)
+        2    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\cookies.py:121(__init__)
+        1    0.000    0.000    0.000    0.000 {function socket.detach at 0x0000023E6A974F40}
+        1    0.000    0.000    0.000    0.000 {method 'replace' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\cookies.py:98(get_new_headers)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\models.py:269(<genexpr>)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\connectionpool.py:343(_validate_conn)
+        1    0.000    0.000    0.000    0.000 queue.py:302(_init)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\urllib3\util\proxy.py:11(connection_requires_http_tunnel)
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\adapters.py:599(add_headers)
+        1    0.000    0.000    0.000    0.000 {built-in method time.monotonic}
+        1    0.000    0.000    0.000    0.000 D:\School 21\DSB4_Package_management_ID_1577671-1\src\jestfile\Lib\site-packages\requests\sessions.py:505(__enter__)
+
+
